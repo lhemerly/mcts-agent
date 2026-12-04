@@ -1,6 +1,6 @@
 # Discriminative MCTS Agent
 
-[![CI](https://github.com/luizh/mcts-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/luizh/mcts-agent/actions/workflows/ci.yml)
+[![CI](https://github.com/lhemerly/mcts-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/lhemerly/mcts-agent/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeSafe Jev Primitives](https://img.shields.io/badge/TypeSafe-Jev%20System%20One-purple.svg)](https://docs.typesafe.ai)
