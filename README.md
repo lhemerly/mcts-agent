@@ -5,6 +5,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeSafe Jev Primitives](https://img.shields.io/badge/TypeSafe-Jev%20System%20One-purple.svg)](https://docs.typesafe.ai)
 
+> **The problem:** LLM agents that plan with plain prompting waste time and tokens on bad paths, retry blindly, and can't tell a promising action from a dead end until they've already run it.
+>
+> **mcts-agent** searches for the best next step *before* it acts — fast discriminative scoring instead of slow random rollouts — then runs only that step in a closed loop of Plan → Execute → Review → Adapt → Assess.
+
 An autonomous reasoning and execution agent powered by **Discriminative Monte Carlo Tree Search (MCTS)**. The system couples **TypeSafe Jev System One Primitives** (`Noul`, `Choice`, `Score`) for lightning-fast, structured discriminative evaluations with **Gemini 3.8 Flash** for action generation in a closed-loop execution environment.
 
 Includes a local **MCTS Agent Web UI** for prompting the agent, following its output and image artifacts live, and loading saved run logs.
